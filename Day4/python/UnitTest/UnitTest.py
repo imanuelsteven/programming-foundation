@@ -7,7 +7,7 @@ def steven_ganteng ():
 class TestLoanAssesment(unittest.TestCase):
 
     def test_customer_eligible(self):
-        result = eligible_check(25,10_000_000)
+        result = eligible_check(25,12_000_000)
         self.assertEqual(result, "Eligible!")
 
     def test_customer_noteligible(self):
